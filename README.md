@@ -1,1 +1,1 @@
-Настольное приложение для управления киберспортивной организацией по CS2: ростер, турниры, финансы и заметки в одном окне. Работает офлайн, данные хранятся локально.
+A desktop application for managing an esports organization for CS2: roster, tournaments, finances, and notes in one window. Works offline, data is stored locally.
