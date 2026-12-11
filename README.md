@@ -1,4 +1,4 @@
-# 🎮 EsportHub
+#  EsportHub
 
 > Data management tool for your CS2 organization.
 
